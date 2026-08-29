@@ -14,6 +14,7 @@ public class CourseTriggerHandler {
             FROM User
             WHERE IsActive = true
             AND Department = 'Sales'
+            System.debug('commiting');
         ];
 
         Set<String> recipientIds = new Set<String>();
